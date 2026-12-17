@@ -1,10 +1,11 @@
 package cmd
 
 import (
+	"os"
+
 	"github.com/gaelgirodon/dirstat/internal/log"
 	"github.com/gaelgirodon/dirstat/internal/report"
 	"github.com/gaelgirodon/dirstat/internal/scan"
-	"os"
 )
 
 // Run handles the command-line, scans the directory and generates reports.

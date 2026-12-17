@@ -3,11 +3,12 @@ package cmd
 import (
 	"bufio"
 	"fmt"
-	"github.com/gaelgirodon/dirstat/internal/log"
 	"os"
 	"os/exec"
 	"runtime"
 	"strings"
+
+	"github.com/gaelgirodon/dirstat/internal/log"
 )
 
 // readDirToScanPath reads the path to the directory to scan from standard input

@@ -5,12 +5,13 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github.com/gaelgirodon/dirstat/internal/log"
-	"github.com/gaelgirodon/dirstat/internal/meta"
-	"github.com/gaelgirodon/dirstat/internal/scan"
 	"os"
 	"path/filepath"
 	"strings"
+
+	"github.com/gaelgirodon/dirstat/internal/log"
+	"github.com/gaelgirodon/dirstat/internal/meta"
+	"github.com/gaelgirodon/dirstat/internal/scan"
 )
 
 // reportName is the report name (without extension).

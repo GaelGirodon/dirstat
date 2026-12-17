@@ -2,9 +2,10 @@ package cmd
 
 import (
 	"flag"
+	"os"
+
 	"github.com/gaelgirodon/dirstat/internal/log"
 	"github.com/gaelgirodon/dirstat/internal/meta"
-	"os"
 )
 
 // handleCLI configures the CLI then parses, validates and returns flags and arguments.
