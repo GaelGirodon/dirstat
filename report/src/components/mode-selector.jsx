@@ -4,7 +4,7 @@
  */
 
 import { Component } from "preact";
-import { sharedState } from "../globals";
+import { sharedState } from "../globals.js";
 
 /**
  * A form allowing to switch between modes (size, count or depth)

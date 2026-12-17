@@ -4,7 +4,7 @@
  */
 
 import { Component } from "preact";
-import { humanize, sharedState } from "../globals";
+import { humanize, sharedState } from "../globals.js";
 
 /**
  * A key indicator displayed in a card.

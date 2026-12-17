@@ -3,7 +3,7 @@
  * Store implementation
  */
 
-import { pick } from "./globals";
+import { pick } from "./globals.js";
 
 /**
  * A basic state management system allowing to share a state

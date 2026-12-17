@@ -4,7 +4,7 @@
  */
 
 import { Component } from "preact";
-import { humanize, pushGet, sharedState, shuffle } from "../globals";
+import { humanize, pushGet, sharedState, shuffle } from "../globals.js";
 
 /**
  * A set of colors for charts

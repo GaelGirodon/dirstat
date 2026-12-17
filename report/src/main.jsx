@@ -5,10 +5,10 @@
 
 import { render } from "preact";
 
-import { ModeSelector } from "./components/mode-selector";
-import { FileExplorer } from "./components/file-explorer";
-import { Indicator } from "./components/indicator";
-import { Chart } from "./components/chart";
+import { ModeSelector } from "./components/mode-selector.jsx";
+import { FileExplorer } from "./components/file-explorer.jsx";
+import { Indicator } from "./components/indicator.jsx";
+import { Chart } from "./components/chart.jsx";
 
 import "./styles/main.css";
 

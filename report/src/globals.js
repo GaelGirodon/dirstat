@@ -3,7 +3,7 @@
  * Global constants and functions
  */
 
-import { Store } from "./store";
+import { Store } from "./store.js";
 
 /**
  * Shared state instance.
