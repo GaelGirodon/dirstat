@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## 0.12.0 - 2026-12-17
+
+- Improve directory scan
+- Update dependencies
+
 ## 0.11.0 - 2022-10-14
 
 - Add sorting to the report
